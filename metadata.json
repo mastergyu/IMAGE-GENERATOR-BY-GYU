@@ -1,0 +1,5 @@
+{
+  "name": "AI Image Studio",
+  "description": "An advanced AI-powered image generator using Google's Gemini and Imagen models. Users can generate stunning visuals from text prompts, upload reference images for contextual generation, and refine their creations with iterative instructions.",
+  "requestFramePermissions": []
+}
